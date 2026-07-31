@@ -1,0 +1,7 @@
+G:\Marwadi University\SEM 5\.NET\Experiments\P2\P2\bin\Debug\P2.exe.config
+G:\Marwadi University\SEM 5\.NET\Experiments\P2\P2\bin\Debug\P2.exe
+G:\Marwadi University\SEM 5\.NET\Experiments\P2\P2\bin\Debug\P2.pdb
+G:\Marwadi University\SEM 5\.NET\Experiments\P2\P2\obj\Debug\P2.csproj.AssemblyReference.cache
+G:\Marwadi University\SEM 5\.NET\Experiments\P2\P2\obj\Debug\P2.csproj.CoreCompileInputs.cache
+G:\Marwadi University\SEM 5\.NET\Experiments\P2\P2\obj\Debug\P2.exe
+G:\Marwadi University\SEM 5\.NET\Experiments\P2\P2\obj\Debug\P2.pdb

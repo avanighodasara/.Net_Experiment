@@ -1,0 +1,7 @@
+G:\Marwadi University\SEM 5\.NET\Experiments\p3\p3\bin\Debug\p3.exe.config
+G:\Marwadi University\SEM 5\.NET\Experiments\p3\p3\bin\Debug\p3.exe
+G:\Marwadi University\SEM 5\.NET\Experiments\p3\p3\bin\Debug\p3.pdb
+G:\Marwadi University\SEM 5\.NET\Experiments\p3\p3\obj\Debug\p3.csproj.AssemblyReference.cache
+G:\Marwadi University\SEM 5\.NET\Experiments\p3\p3\obj\Debug\p3.csproj.CoreCompileInputs.cache
+G:\Marwadi University\SEM 5\.NET\Experiments\p3\p3\obj\Debug\p3.exe
+G:\Marwadi University\SEM 5\.NET\Experiments\p3\p3\obj\Debug\p3.pdb
